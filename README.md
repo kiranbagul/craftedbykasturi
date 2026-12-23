@@ -28,3 +28,16 @@ Collection counts on the page update automatically.
 ## Contact details
 
 The email and WhatsApp number (`918421062263`) appear in `index.html` and `script.js`. Update both if they change.
+
+## QR code
+
+`qr/kasturi-qr.png` is the QR code on its own, with the logo in the centre. `qr/kasturi-qr-card.png` is a printable 6 × 8.3 in card at 300 dpi. Both point to https://www.kiranbagul.com/craftedbykasturi/.
+
+To rebuild them, for example if the address changes, edit `URL` in `tools/make_qr.py` and run:
+
+```sh
+pip3 install segno pillow zxing-cpp opencv-python
+python3 tools/make_qr.py --fonts /path/to/fonts
+```
+
+The fonts folder needs these Google Fonts files: `PinyonScript-Regular.ttf`, `CormorantGaramond-VF.ttf`, `CormorantGaramond-Italic.ttf`, `Jost-Regular.ttf` and `Jost-Light.ttf`. The script checks that the code scans at sizes down to about 2 cm when printed, and stops with an error if it doesn't.
