@@ -2,164 +2,548 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
     <meta name="color-scheme" content="light">
-    <title>Kasturi - Handmade Crochet Creations | Amigurumi, Keychains & Accessories</title>
-    <meta name="description" content="Discover Kasturi's beautiful handmade crochet creations including amigurumi, keychains, hair accessories, and more. Each piece lovingly crafted with care. Based in Kalyan, Mumbai.">
-    <meta name="keywords" content="crochet, handmade, amigurumi, keychains, hair accessories, handcrafted, custom crochet, Kalyan, Mumbai">
+    <meta name="theme-color" content="#f8f1ea">
+    <title>Crafted by Kasturi · Handmade Crochet Keychains, Bag Charms, Flowers &amp; Amigurumi</title>
+    <meta name="description" content="Handmade crochet keychains, bag charms, forever flowers, hair accessories, amigurumi and beanies by Kasturi. Made in small batches in Kalyan, Mumbai. Custom colours on request.">
     <meta name="author" content="Kasturi">
-    <link rel="icon" type="image/png" sizes="32x32" href="logo.png">
-    <link rel="apple-touch-icon" href="logo.png">
+    <meta property="og:title" content="Crafted by Kasturi · Handmade Crochet">
+    <meta property="og:description" content="Little crochet things, stitched by hand in Kalyan, Mumbai.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="images/flowers/tulip-bouquet.jpg">
+    <link rel="icon" type="image/png" href="images/brand/favicon.png">
+    <link rel="apple-touch-icon" href="images/brand/apple-touch-icon.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300;400;500;600&family=Playfair+Display:wght@400;500&display=swap" rel="stylesheet">
-    <link rel="preload" href="logo.png" as="image">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500&family=Pinyon+Script&display=swap" rel="stylesheet">
+    <link rel="preload" as="image" type="image/webp" href="images/flowers/tulip-bouquet-640.webp" imagesrcset="images/flowers/tulip-bouquet-640.webp 640w, images/flowers/tulip-bouquet.webp 1079w" imagesizes="(min-width: 900px) 40vw, 78vw">
     <link rel="stylesheet" href="styles.css">
+    <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
-    <nav>
-        <div class="nav-container">
-            <div class="logo">
-                <img src="logo.png" alt="Kasturi">
-            </div>
-            <div class="nav-links">
-                <a href="#products">Products</a>
+    <a class="skip-link" href="#collection">Skip to the collection</a>
+
+    <!-- Shared SVG symbols -->
+    <svg width="0" height="0" class="sr-only" aria-hidden="true" focusable="false">
+        <symbol id="i-flower" viewBox="0 0 40 40">
+            <g fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round">
+                <ellipse cx="20" cy="10" rx="5" ry="8"/>
+                <ellipse cx="20" cy="30" rx="5" ry="8"/>
+                <ellipse cx="10" cy="20" rx="8" ry="5"/>
+                <ellipse cx="30" cy="20" rx="8" ry="5"/>
+            </g>
+            <circle cx="20" cy="20" r="3.4" fill="currentColor"/>
+        </symbol>
+        <symbol id="i-whatsapp" viewBox="0 0 32 32">
+            <path fill="currentColor" d="M16 0C7.163 0 0 7.163 0 16c0 2.825.737 5.607 2.137 8.048L0 32l7.933-2.127A15.9 15.9 0 0 0 16 32c8.837 0 16-7.163 16-16S24.837 0 16 0zm0 29.467a13.4 13.4 0 0 1-7.07-1.87l-.507-.292-5.247 1.408 1.417-5.267-.316-.523A13.47 13.47 0 0 1 2.467 16C2.467 8.533 8.542 2.467 16 2.467S29.533 8.542 29.533 16 23.458 29.467 16 29.467zm5.933-10.8c-.333-.167-1.933-.958-2.233-1.067s-.517-.167-.733.167c-.217.333-.833 1.067-1.025 1.283s-.375.25-.708.083c-.333-.167-1.417-.525-2.692-1.667-.992-.883-1.658-1.975-1.85-2.308s-.021-.512.146-.679c.15-.146.333-.383.5-.575s.225-.333.333-.558c.108-.225.058-.417-.025-.575s-.733-1.767-1.008-2.417c-.267-.633-.533-.55-.733-.558-.192-.008-.408-.008-.625-.008s-.575.083-.875.417c-.3.333-1.158 1.133-1.158 2.767s1.183 3.208 1.35 3.433c.167.225 2.333 3.567 5.65 5.008.792.342 1.408.546 1.892.7.792.25 1.517.217 2.092.133.633-.092 1.933-.792 2.208-1.558s.275-1.425.192-1.558c-.083-.133-.308-.217-.642-.383z"/>
+        </symbol>
+        <symbol id="i-mail" viewBox="0 0 24 24">
+            <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m4 7 8 6 8-6"/>
+            </g>
+        </symbol>
+        <symbol id="i-pin" viewBox="0 0 24 24">
+            <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4"/>
+            </g>
+        </symbol>
+        <symbol id="i-arrow" viewBox="0 0 24 24">
+            <path d="M5 12h14m-5-5 5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+        </symbol>
+    </svg>
+
+    <header class="site-header" id="top">
+        <nav class="nav" aria-label="Main">
+            <a href="#top" class="nav-brand" aria-label="Crafted by Kasturi, back to top">
+                <img src="images/brand/logo-circle.png" alt="" width="44" height="44">
+                <span>Kasturi</span>
+            </a>
+            <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu">
+                <span class="nav-toggle-lines" aria-hidden="true"></span>
+                <span class="nav-toggle-label">Menu</span>
+            </button>
+            <div class="nav-menu" id="nav-menu">
+                <a href="#collections">Collections</a>
+                <a href="#collection">Gallery</a>
                 <a href="#about">About</a>
+                <a href="#order">How to order</a>
                 <a href="#contact">Contact</a>
+                <a class="nav-cta" href="https://wa.me/918421062263?text=Hi%20Kasturi!%20I%27d%20love%20to%20order%20a%20crochet%20piece." target="_blank" rel="noopener noreferrer">
+                    <svg width="18" height="18" aria-hidden="true"><use href="#i-whatsapp"/></svg>
+                    Order on WhatsApp
+                </a>
             </div>
-        </div>
-    </nav>
+        </nav>
+    </header>
 
-    <section class="hero">
-        <div class="hero-content">
-            <img src="logo.png" alt="Kasturi Handmade Crochet Logo" class="hero-logo" width="300" height="300">
-            <h1>Welcome to Kasturi's World</h1>
-            <p>Handcrafted with love, one stitch at a time</p>
-            <a href="#products" class="cta-button">Explore Creations</a>
-        </div>
-    </section>
-
-    <section id="about" class="about">
-        <div class="container">
-            <h2>About Kasturi</h2>
-            <p>Every piece is made with care and creativity. I love bringing colorful, cozy crochet creations to life - from cute amigurumi to warm accessories. Each item is unique and made just for you!</p>
-        </div>
-    </section>
-
-    <section id="products" class="products">
-        <div class="container">
-            <h2>My Creations</h2>
-            <p class="products-subtitle">Each piece is lovingly handcrafted with care 🧶</p>
-            
-            <div class="category-filters">
-                <button class="filter-btn active" data-category="all">All</button>
-                <button class="filter-btn" data-category="keychains">Keychains</button>
-                <button class="filter-btn" data-category="hair">Hair Accessories</button>
-                <button class="filter-btn" data-category="flowers">Flowers</button>
-                <button class="filter-btn" data-category="amigurumi">Amigurumi</button>
-                <button class="filter-btn" data-category="beanies">Beanies</button>
+    <main>
+        <!-- Hero -->
+        <section class="hero" aria-labelledby="hero-title">
+            <div class="hero-text">
+                <p class="script hero-kicker">Crafted by Kasturi</p>
+                <h1 id="hero-title">Little things,<br><em>stitched</em> with love.</h1>
+                <p class="hero-lede">Crochet keychains, bag charms, flowers that never wilt and tiny friends, each one made by hand, one loop at a time, in Kalyan, Mumbai.</p>
+                <div class="hero-actions">
+                    <a href="#collection" class="btn btn-primary">See the collection
+                        <svg width="18" height="18" aria-hidden="true"><use href="#i-arrow"/></svg>
+                    </a>
+                    <a href="#order" class="btn btn-ghost">How to order</a>
+                </div>
             </div>
 
-            <div class="product-grid">
-                <div class="product-card" data-category="amigurumi">
-                    <div class="product-image">
-                        <img src="images/product1.jpeg" alt="Handmade Amigurumi Heart" loading="lazy" width="300" height="280">
-                    </div>
-                    <h3>Amigurumi Heart</h3>
+            <div class="hero-art" aria-hidden="true">
+                <svg class="yarn-line" viewBox="0 0 400 300" preserveAspectRatio="none">
+                    <path d="M-10 240 C 60 170, 120 290, 190 220 S 300 110, 260 70 S 170 60, 210 120 S 340 200, 420 140" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="2 7"/>
+                </svg>
+                <div class="hero-arch">
+                    <picture>
+                        <source type="image/webp" srcset="images/flowers/tulip-bouquet-640.webp 640w, images/flowers/tulip-bouquet.webp 1079w" sizes="(min-width: 900px) 40vw, 78vw">
+                        <img src="images/flowers/tulip-bouquet.jpg" alt="" width="1079" height="1152" fetchpriority="high">
+                    </picture>
                 </div>
-                <div class="product-card" data-category="keychains amigurumi">
-                    <div class="product-image">
-                        <img src="images/product2.jpeg" alt="Handmade Amigurumi Bee Keychain" loading="lazy" width="300" height="280">
-                    </div>
-                    <h3>Amigurumi Bee Keychain</h3>
+                <div class="hero-bubble hero-bubble--a">
+                    <img src="images/amigurumi/bumble-bee-640.webp" alt="" width="640" height="912">
                 </div>
-                <div class="product-card" data-category="flowers">
-                    <div class="product-image">
-                        <img src="images/product3.jpeg" alt="Handmade Crochet Rose" loading="lazy" width="300" height="280">
-                    </div>
-                    <h3>Crochet Rose</h3>
+                <div class="hero-bubble hero-bubble--b">
+                    <img src="images/keychains/daisy-leaf-keychain-640.webp" alt="" width="640" height="634">
                 </div>
-                <div class="product-card" data-category="flowers">
-                    <div class="product-image">
-                        <img src="images/product4.jpeg" alt="Handmade Crochet Tulip" loading="lazy" width="300" height="280">
-                    </div>
-                    <h3>Crochet Tulip</h3>
-                </div>
-                <div class="product-card" data-category="hair">
-                    <div class="product-image">
-                        <img src="images/product5.jpeg" alt="Handmade Crochet Bow Hairpin" loading="lazy" width="300" height="280">
-                    </div>
-                    <h3>Crochet Bow Hairpin</h3>
-                </div>
-                <div class="product-card" data-category="keychains flowers">
-                    <div class="product-image">
-                        <img src="images/product6.jpeg" alt="Handmade Crochet Sunflower Keychain" loading="lazy" width="300" height="280">
-                    </div>
-                    <h3>Crochet Sunflower Keychain</h3>
-                </div>
-                <div class="product-card" data-category="hair flowers">
-                    <div class="product-image">
-                        <img src="images/product7.jpeg" alt="Handmade Daisy Hair Tie" loading="lazy" width="300" height="280">
-                    </div>
-                    <h3>Daisy Hair Tie</h3>
-                </div>
-                <div class="product-card" data-category="keychains amigurumi">
-                    <div class="product-image">
-                        <img src="images/product8.jpeg" alt="Handmade Amigurumi Bee Keychain" loading="lazy" width="300" height="280">
-                    </div>
-                    <h3>Amigurumi Bee Keychain</h3>
-                </div>
-                <div class="product-card" data-category="hair">
-                    <div class="product-image">
-                        <img src="images/product9.jpeg" alt="Handmade Crochet Bow Hairpin" loading="lazy" width="300" height="280">
-                    </div>
-                    <h3>Crochet Bow Hairpin</h3>
-                </div>
-                <div class="product-card" data-category="beanies">
-                    <div class="product-image">
-                        <img src="images/product10.jpeg" alt="Handmade Cozy Beanie" loading="lazy" width="300" height="280">
-                    </div>
-                    <h3>Cozy Beanie</h3>
-                </div>
-                <div class="product-card" data-category="keychains">
-                    <div class="product-image">
-                        <img src="images/product11.png" alt="Handmade Crochet Keychain" loading="lazy" width="300" height="280">
-                    </div>
-                    <h3>Crochet Keychain</h3>
-                </div>
-                <div class="product-card" data-category="keychains">
-                    <div class="product-image">
-                        <img src="images/product12.png" alt="Handmade Crochet Keychain" loading="lazy" width="300" height="280">
-                    </div>
-                    <h3>Crochet Keychain</h3>
+                <div class="hero-badge">
+                    <svg width="22" height="22"><use href="#i-flower"/></svg>
+                    <span>100% <br>handmade</span>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <section id="contact" class="contact">
-        <div class="container">
-            <h2>Get in Touch</h2>
-            <p>Interested in a custom piece or have questions? I'd love to hear from you!</p>
-            <div class="contact-info">
-                <p>📧 Email: <a href="mailto:craftedbykasturi@gmail.com">craftedbykasturi@gmail.com</a></p>
-                <p>📍 Based in Kalyan, Mumbai</p>
-                <p>📱 Available at school or message for orders!</p>
+        <!-- Marquee -->
+        <div class="marquee" aria-hidden="true">
+            <div class="marquee-track">
+                <span>Keychains</span><svg><use href="#i-flower"/></svg>
+                <span>Bag charms</span><svg><use href="#i-flower"/></svg>
+                <span>Forever flowers</span><svg><use href="#i-flower"/></svg>
+                <span>Amigurumi</span><svg><use href="#i-flower"/></svg>
+                <span>Hair accessories</span><svg><use href="#i-flower"/></svg>
+                <span>Cosy beanies</span><svg><use href="#i-flower"/></svg>
+                <span>Keychains</span><svg><use href="#i-flower"/></svg>
+                <span>Bag charms</span><svg><use href="#i-flower"/></svg>
+                <span>Forever flowers</span><svg><use href="#i-flower"/></svg>
+                <span>Amigurumi</span><svg><use href="#i-flower"/></svg>
+                <span>Hair accessories</span><svg><use href="#i-flower"/></svg>
+                <span>Cosy beanies</span><svg><use href="#i-flower"/></svg>
             </div>
         </div>
-    </section>
 
-    <footer>
-        <div class="container">
-            <p>&copy; 2026 Kasturi - Handmade with ❤️</p>
-        </div>
+        <!-- Collections -->
+        <section id="collections" class="section collections" aria-labelledby="collections-title">
+            <header class="section-head reveal">
+                <p class="script">browse by</p>
+                <h2 id="collections-title">Collections</h2>
+            </header>
+            <ul class="collection-rail" role="list">
+                <li><a class="collection-card reveal" href="#collection" data-go="keychains">
+                    <span class="collection-img"><img src="images/keychains/evil-eye-keychains-640.webp" alt="" loading="lazy" width="640" height="867"></span>
+                    <span class="collection-name">Keychains</span><span class="collection-count" data-count="keychains"></span>
+                </a></li>
+                <li><a class="collection-card reveal" href="#collection" data-go="bag-charms">
+                    <span class="collection-img"><img src="images/bag-charms/cherry-bag-charm-640.webp" alt="" loading="lazy" width="640" height="833"></span>
+                    <span class="collection-name">Bag Charms</span><span class="collection-count" data-count="bag-charms"></span>
+                </a></li>
+                <li><a class="collection-card reveal" href="#collection" data-go="flowers">
+                    <span class="collection-img"><img src="images/flowers/pink-rose-stem-640.webp" alt="" loading="lazy" width="640" height="724"></span>
+                    <span class="collection-name">Forever Flowers</span><span class="collection-count" data-count="flowers"></span>
+                </a></li>
+                <li><a class="collection-card reveal" href="#collection" data-go="amigurumi">
+                    <span class="collection-img"><img src="images/amigurumi/bunny-keychains-640.webp" alt="" loading="lazy" width="640" height="814"></span>
+                    <span class="collection-name">Amigurumi</span><span class="collection-count" data-count="amigurumi"></span>
+                </a></li>
+                <li><a class="collection-card reveal" href="#collection" data-go="hair-accessories">
+                    <span class="collection-img"><img src="images/hair-accessories/tulip-hair-tie-640.webp" alt="" loading="lazy" width="640" height="791"></span>
+                    <span class="collection-name">Hair Accessories</span><span class="collection-count" data-count="hair-accessories"></span>
+                </a></li>
+                <li><a class="collection-card reveal" href="#collection" data-go="beanies">
+                    <span class="collection-img"><img src="images/beanies/ribbed-beanie-trio-640.webp" alt="" loading="lazy" width="640" height="633"></span>
+                    <span class="collection-name">Beanies</span><span class="collection-count" data-count="beanies"></span>
+                </a></li>
+            </ul>
+        </section>
+
+        <!-- Gallery -->
+        <section id="collection" class="section gallery" aria-labelledby="gallery-title">
+            <header class="section-head reveal">
+                <p class="script">the whole</p>
+                <h2 id="gallery-title">Collection</h2>
+                <p class="section-sub">Tap any piece to see it up close and ask about it.</p>
+            </header>
+
+            <div class="filters" role="toolbar" aria-label="Filter by category">
+                <button class="chip is-active" data-filter="all" aria-pressed="true">All</button>
+                <button class="chip" data-filter="keychains" aria-pressed="false">Keychains</button>
+                <button class="chip" data-filter="bag-charms" aria-pressed="false">Bag Charms</button>
+                <button class="chip" data-filter="flowers" aria-pressed="false">Flowers</button>
+                <button class="chip" data-filter="amigurumi" aria-pressed="false">Amigurumi</button>
+                <button class="chip" data-filter="hair-accessories" aria-pressed="false">Hair</button>
+                <button class="chip" data-filter="beanies" aria-pressed="false">Beanies</button>
+            </div>
+
+            <div class="masonry" id="gallery-grid">
+<!-- gallery:start (generated by tools/build_gallery.py) -->
+                <figure class="tile reveal" data-tags="flowers">
+                    <button class="tile-btn" data-full="images/flowers/tulip-bouquet.webp" data-title="Forever Tulip Bouquet" data-cat="Forever Flower" data-desc="A rainbow bunch of crochet tulips that never wilt." aria-label="View Forever Tulip Bouquet">
+                        <picture>
+                            <source type="image/webp" srcset="images/flowers/tulip-bouquet-640.webp 640w, images/flowers/tulip-bouquet.webp 1079w" sizes="(min-width: 1100px) 23vw, (min-width: 700px) 31vw, 47vw">
+                            <img src="images/flowers/tulip-bouquet.jpg" alt="Handmade crochet forever tulip bouquet by Kasturi" width="1079" height="1152" loading="eager" decoding="async">
+                        </picture>
+                    </button>
+                    <figcaption><span class="tile-cat">Forever Flower</span><span class="tile-title">Forever Tulip Bouquet</span></figcaption>
+                </figure>
+                <figure class="tile reveal" data-tags="amigurumi">
+                    <button class="tile-btn" data-full="images/amigurumi/bumble-bee.webp" data-title="Bumble Bee Buddy" data-cat="Amigurumi" data-desc="A chubby, smiley bee that fits right in your palm." aria-label="View Bumble Bee Buddy">
+                        <picture>
+                            <source type="image/webp" srcset="images/amigurumi/bumble-bee-640.webp 640w, images/amigurumi/bumble-bee.webp 983w" sizes="(min-width: 1100px) 23vw, (min-width: 700px) 31vw, 47vw">
+                            <img src="images/amigurumi/bumble-bee.jpg" alt="Handmade crochet bumble bee buddy by Kasturi" width="983" height="1400" loading="eager" decoding="async">
+                        </picture>
+                    </button>
+                    <figcaption><span class="tile-cat">Amigurumi</span><span class="tile-title">Bumble Bee Buddy</span></figcaption>
+                </figure>
+                <figure class="tile reveal" data-tags="keychains">
+                    <button class="tile-btn" data-full="images/keychains/evil-eye-keychains.webp" data-title="Evil Eye Keychains" data-cat="Keychain" data-desc="Classic blue nazar keychains for good luck on the go." aria-label="View Evil Eye Keychains">
+                        <picture>
+                            <source type="image/webp" srcset="images/keychains/evil-eye-keychains-640.webp 640w, images/keychains/evil-eye-keychains.webp 1034w" sizes="(min-width: 1100px) 23vw, (min-width: 700px) 31vw, 47vw">
+                            <img src="images/keychains/evil-eye-keychains.jpg" alt="Handmade crochet evil eye keychains by Kasturi" width="1034" height="1400" loading="eager" decoding="async">
+                        </picture>
+                    </button>
+                    <figcaption><span class="tile-cat">Keychain</span><span class="tile-title">Evil Eye Keychains</span></figcaption>
+                </figure>
+                <figure class="tile reveal" data-tags="bag-charms">
+                    <button class="tile-btn" data-full="images/bag-charms/blush-bow-bag-charm.webp" data-title="Blush Bow Bag Charm" data-cat="Bag Charm" data-desc="A soft pink bow with a bead accent for your handbag." aria-label="View Blush Bow Bag Charm">
+                        <picture>
+                            <source type="image/webp" srcset="images/bag-charms/blush-bow-bag-charm-640.webp 640w, images/bag-charms/blush-bow-bag-charm.webp 1079w" sizes="(min-width: 1100px) 23vw, (min-width: 700px) 31vw, 47vw">
+                            <img src="images/bag-charms/blush-bow-bag-charm.jpg" alt="Handmade crochet blush bow bag charm by Kasturi" width="1079" height="1059" loading="eager" decoding="async">
+                        </picture>
+                    </button>
+                    <figcaption><span class="tile-cat">Bag Charm</span><span class="tile-title">Blush Bow Bag Charm</span></figcaption>
+                </figure>
+                <figure class="tile reveal" data-tags="keychains flowers">
+                    <button class="tile-btn" data-full="images/keychains/puffy-flower-keychains.webp" data-title="Puffy Flower Keychains" data-cat="Keychain" data-desc="Squishy six-petal flowers in sage, cream, blush and coral." aria-label="View Puffy Flower Keychains">
+                        <picture>
+                            <source type="image/webp" srcset="images/keychains/puffy-flower-keychains-640.webp 640w, images/keychains/puffy-flower-keychains.webp 957w" sizes="(min-width: 1100px) 23vw, (min-width: 700px) 31vw, 47vw">
+                            <img src="images/keychains/puffy-flower-keychains.jpg" alt="Handmade crochet puffy flower keychains by Kasturi" width="957" height="1047" loading="lazy" decoding="async">
+                        </picture>
+                    </button>
+                    <figcaption><span class="tile-cat">Keychain</span><span class="tile-title">Puffy Flower Keychains</span></figcaption>
+                </figure>
+                <figure class="tile reveal" data-tags="bag-charms">
+                    <button class="tile-btn" data-full="images/bag-charms/cherry-bag-charm.webp" data-title="Cherry Bag Charm" data-cat="Bag Charm" data-desc="Deep red cherries on a leafy stem for totes and backpacks." aria-label="View Cherry Bag Charm">
+                        <picture>
+                            <source type="image/webp" srcset="images/bag-charms/cherry-bag-charm-640.webp 640w, images/bag-charms/cherry-bag-charm.webp 1075w" sizes="(min-width: 1100px) 23vw, (min-width: 700px) 31vw, 47vw">
+                            <img src="images/bag-charms/cherry-bag-charm.jpg" alt="Handmade crochet cherry bag charm by Kasturi" width="1075" height="1400" loading="lazy" decoding="async">
+                        </picture>
+                    </button>
+                    <figcaption><span class="tile-cat">Bag Charm</span><span class="tile-title">Cherry Bag Charm</span></figcaption>
+                </figure>
+                <figure class="tile reveal" data-tags="amigurumi keychains">
+                    <button class="tile-btn" data-full="images/amigurumi/bunny-keychains.webp" data-title="Bunny Keychains" data-cat="Amigurumi" data-desc="Little bunny faces in white, cocoa and black." aria-label="View Bunny Keychains">
+                        <picture>
+                            <source type="image/webp" srcset="images/amigurumi/bunny-keychains-640.webp 640w, images/amigurumi/bunny-keychains.webp 1080w" sizes="(min-width: 1100px) 23vw, (min-width: 700px) 31vw, 47vw">
+                            <img src="images/amigurumi/bunny-keychains.jpg" alt="Handmade crochet bunny keychains by Kasturi" width="1080" height="1374" loading="lazy" decoding="async">
+                        </picture>
+                    </button>
+                    <figcaption><span class="tile-cat">Amigurumi</span><span class="tile-title">Bunny Keychains</span></figcaption>
+                </figure>
+                <figure class="tile reveal" data-tags="flowers">
+                    <button class="tile-btn" data-full="images/flowers/pink-rose-stem.webp" data-title="Long-stem Rose" data-cat="Forever Flower" data-desc="A single hot-pink rose with leaves, made to last." aria-label="View Long-stem Rose">
+                        <picture>
+                            <source type="image/webp" srcset="images/flowers/pink-rose-stem-640.webp 640w, images/flowers/pink-rose-stem.webp 1080w" sizes="(min-width: 1100px) 23vw, (min-width: 700px) 31vw, 47vw">
+                            <img src="images/flowers/pink-rose-stem.jpg" alt="Handmade crochet long-stem rose by Kasturi" width="1080" height="1222" loading="lazy" decoding="async">
+                        </picture>
+                    </button>
+                    <figcaption><span class="tile-cat">Forever Flower</span><span class="tile-title">Long-stem Rose</span></figcaption>
+                </figure>
+                <figure class="tile reveal" data-tags="keychains">
+                    <button class="tile-btn" data-full="images/keychains/strawberry-keychains.webp" data-title="Strawberry Keychains" data-cat="Keychain" data-desc="Juicy red strawberries with tiny seeds and green tops." aria-label="View Strawberry Keychains">
+                        <picture>
+                            <source type="image/webp" srcset="images/keychains/strawberry-keychains-640.webp 640w, images/keychains/strawberry-keychains.webp 1080w" sizes="(min-width: 1100px) 23vw, (min-width: 700px) 31vw, 47vw">
+                            <img src="images/keychains/strawberry-keychains.jpg" alt="Handmade crochet strawberry keychains by Kasturi" width="1080" height="1384" loading="lazy" decoding="async">
+                        </picture>
+                    </button>
+                    <figcaption><span class="tile-cat">Keychain</span><span class="tile-title">Strawberry Keychains</span></figcaption>
+                </figure>
+                <figure class="tile reveal" data-tags="keychains flowers">
+                    <button class="tile-btn" data-full="images/keychains/daisy-leaf-keychain.webp" data-title="Daisy &amp; Leaf Keychain" data-cat="Keychain" data-desc="A sunny white daisy with a little green leaf." aria-label="View Daisy &amp; Leaf Keychain">
+                        <picture>
+                            <source type="image/webp" srcset="images/keychains/daisy-leaf-keychain-640.webp 640w, images/keychains/daisy-leaf-keychain.webp 1080w" sizes="(min-width: 1100px) 23vw, (min-width: 700px) 31vw, 47vw">
+                            <img src="images/keychains/daisy-leaf-keychain.jpg" alt="Handmade crochet daisy &amp; leaf keychain by Kasturi" width="1080" height="1070" loading="lazy" decoding="async">
+                        </picture>
+                    </button>
+                    <figcaption><span class="tile-cat">Keychain</span><span class="tile-title">Daisy &amp; Leaf Keychain</span></figcaption>
+                </figure>
+                <figure class="tile reveal" data-tags="beanies">
+                    <button class="tile-btn" data-full="images/beanies/ribbed-beanie-trio.webp" data-title="Ribbed Beanies" data-cat="Beanie" data-desc="Warm ribbed beanies in denim, navy and cream." aria-label="View Ribbed Beanies">
+                        <picture>
+                            <source type="image/webp" srcset="images/beanies/ribbed-beanie-trio-640.webp 640w, images/beanies/ribbed-beanie-trio.webp 1079w" sizes="(min-width: 1100px) 23vw, (min-width: 700px) 31vw, 47vw">
+                            <img src="images/beanies/ribbed-beanie-trio.jpg" alt="Handmade crochet ribbed beanies by Kasturi" width="1079" height="1068" loading="lazy" decoding="async">
+                        </picture>
+                    </button>
+                    <figcaption><span class="tile-cat">Beanie</span><span class="tile-title">Ribbed Beanies</span></figcaption>
+                </figure>
+                <figure class="tile reveal" data-tags="bag-charms flowers">
+                    <button class="tile-btn" data-full="images/bag-charms/lily-of-the-valley-bag-charm.webp" data-title="Lily of the Valley Charm" data-cat="Bag Charm" data-desc="Delicate white bell flowers on a green stem." aria-label="View Lily of the Valley Charm">
+                        <picture>
+                            <source type="image/webp" srcset="images/bag-charms/lily-of-the-valley-bag-charm-640.webp 640w, images/bag-charms/lily-of-the-valley-bag-charm.webp 1080w" sizes="(min-width: 1100px) 23vw, (min-width: 700px) 31vw, 47vw">
+                            <img src="images/bag-charms/lily-of-the-valley-bag-charm.jpg" alt="Handmade crochet lily of the valley charm by Kasturi" width="1080" height="1384" loading="lazy" decoding="async">
+                        </picture>
+                    </button>
+                    <figcaption><span class="tile-cat">Bag Charm</span><span class="tile-title">Lily of the Valley Charm</span></figcaption>
+                </figure>
+                <figure class="tile reveal" data-tags="keychains">
+                    <button class="tile-btn" data-full="images/keychains/heart-keychain-trio.webp" data-title="Puffy Heart Keychains" data-cat="Keychain" data-desc="Plump hearts in blush, wine and mint." aria-label="View Puffy Heart Keychains">
+                        <picture>
+                            <source type="image/webp" srcset="images/keychains/heart-keychain-trio-640.webp 640w, images/keychains/heart-keychain-trio.webp 1080w" sizes="(min-width: 1100px) 23vw, (min-width: 700px) 31vw, 47vw">
+                            <img src="images/keychains/heart-keychain-trio.jpg" alt="Handmade crochet puffy heart keychains by Kasturi" width="1080" height="1377" loading="lazy" decoding="async">
+                        </picture>
+                    </button>
+                    <figcaption><span class="tile-cat">Keychain</span><span class="tile-title">Puffy Heart Keychains</span></figcaption>
+                </figure>
+                <figure class="tile reveal" data-tags="amigurumi keychains">
+                    <button class="tile-btn" data-full="images/amigurumi/sea-turtle-keychain.webp" data-title="Sea Turtle Keychain" data-cat="Amigurumi" data-desc="A sky-blue turtle with a swirl shell." aria-label="View Sea Turtle Keychain">
+                        <picture>
+                            <source type="image/webp" srcset="images/amigurumi/sea-turtle-keychain-640.webp 640w, images/amigurumi/sea-turtle-keychain.webp 1080w" sizes="(min-width: 1100px) 23vw, (min-width: 700px) 31vw, 47vw">
+                            <img src="images/amigurumi/sea-turtle-keychain.jpg" alt="Handmade crochet sea turtle keychain by Kasturi" width="1080" height="1073" loading="lazy" decoding="async">
+                        </picture>
+                    </button>
+                    <figcaption><span class="tile-cat">Amigurumi</span><span class="tile-title">Sea Turtle Keychain</span></figcaption>
+                </figure>
+                <figure class="tile reveal" data-tags="bag-charms flowers">
+                    <button class="tile-btn" data-full="images/bag-charms/tulip-bag-charm.webp" data-title="Tulip Bag Charm" data-cat="Bag Charm" data-desc="Twin pink tulips with a bright green bow." aria-label="View Tulip Bag Charm">
+                        <picture>
+                            <source type="image/webp" srcset="images/bag-charms/tulip-bag-charm-640.webp 640w, images/bag-charms/tulip-bag-charm.webp 1080w" sizes="(min-width: 1100px) 23vw, (min-width: 700px) 31vw, 47vw">
+                            <img src="images/bag-charms/tulip-bag-charm.jpg" alt="Handmade crochet tulip bag charm by Kasturi" width="1080" height="1042" loading="lazy" decoding="async">
+                        </picture>
+                    </button>
+                    <figcaption><span class="tile-cat">Bag Charm</span><span class="tile-title">Tulip Bag Charm</span></figcaption>
+                </figure>
+                <figure class="tile reveal" data-tags="keychains">
+                    <button class="tile-btn" data-full="images/keychains/fuchsia-bow-keychain.webp" data-title="Fuchsia Bow Keychain" data-cat="Keychain" data-desc="A bold pink bow for keys, zips and bags." aria-label="View Fuchsia Bow Keychain">
+                        <picture>
+                            <source type="image/webp" srcset="images/keychains/fuchsia-bow-keychain-640.webp 640w, images/keychains/fuchsia-bow-keychain.webp 1080w" sizes="(min-width: 1100px) 23vw, (min-width: 700px) 31vw, 47vw">
+                            <img src="images/keychains/fuchsia-bow-keychain.jpg" alt="Handmade crochet fuchsia bow keychain by Kasturi" width="1080" height="1376" loading="lazy" decoding="async">
+                        </picture>
+                    </button>
+                    <figcaption><span class="tile-cat">Keychain</span><span class="tile-title">Fuchsia Bow Keychain</span></figcaption>
+                </figure>
+                <figure class="tile reveal" data-tags="hair-accessories flowers">
+                    <button class="tile-btn" data-full="images/hair-accessories/tulip-hair-tie.webp" data-title="Tulip Hair Tie" data-cat="Hair Accessory" data-desc="Pink tulips dangling from a stretchy hair tie." aria-label="View Tulip Hair Tie">
+                        <picture>
+                            <source type="image/webp" srcset="images/hair-accessories/tulip-hair-tie-640.webp 640w, images/hair-accessories/tulip-hair-tie.webp 1080w" sizes="(min-width: 1100px) 23vw, (min-width: 700px) 31vw, 47vw">
+                            <img src="images/hair-accessories/tulip-hair-tie.jpg" alt="Handmade crochet tulip hair tie by Kasturi" width="1080" height="1335" loading="lazy" decoding="async">
+                        </picture>
+                    </button>
+                    <figcaption><span class="tile-cat">Hair Accessory</span><span class="tile-title">Tulip Hair Tie</span></figcaption>
+                </figure>
+                <figure class="tile reveal" data-tags="flowers">
+                    <button class="tile-btn" data-full="images/flowers/red-rose-stem.webp" data-title="Red Rose" data-cat="Forever Flower" data-desc="A classic red rose for someone special." aria-label="View Red Rose">
+                        <picture>
+                            <source type="image/webp" srcset="images/flowers/red-rose-stem-640.webp 640w, images/flowers/red-rose-stem.webp 620w" sizes="(min-width: 1100px) 23vw, (min-width: 700px) 31vw, 47vw">
+                            <img src="images/flowers/red-rose-stem.jpg" alt="Handmade crochet red rose by Kasturi" width="620" height="794" loading="lazy" decoding="async">
+                        </picture>
+                    </button>
+                    <figcaption><span class="tile-cat">Forever Flower</span><span class="tile-title">Red Rose</span></figcaption>
+                </figure>
+                <figure class="tile reveal" data-tags="keychains flowers">
+                    <button class="tile-btn" data-full="images/keychains/sunflower-keychain.webp" data-title="Sunflower Keychain" data-cat="Keychain" data-desc="A golden sunflower with a leaf, full of sunshine." aria-label="View Sunflower Keychain">
+                        <picture>
+                            <source type="image/webp" srcset="images/keychains/sunflower-keychain-640.webp 640w, images/keychains/sunflower-keychain.webp 720w" sizes="(min-width: 1100px) 23vw, (min-width: 700px) 31vw, 47vw">
+                            <img src="images/keychains/sunflower-keychain.jpg" alt="Handmade crochet sunflower keychain by Kasturi" width="720" height="896" loading="lazy" decoding="async">
+                        </picture>
+                    </button>
+                    <figcaption><span class="tile-cat">Keychain</span><span class="tile-title">Sunflower Keychain</span></figcaption>
+                </figure>
+                <figure class="tile reveal" data-tags="hair-accessories flowers">
+                    <button class="tile-btn" data-full="images/hair-accessories/daisy-hair-clips.webp" data-title="Daisy Hair Clips" data-cat="Hair Accessory" data-desc="A pair of cheerful daisies to clip into your hair." aria-label="View Daisy Hair Clips">
+                        <picture>
+                            <source type="image/webp" srcset="images/hair-accessories/daisy-hair-clips-640.webp 640w, images/hair-accessories/daisy-hair-clips.webp 604w" sizes="(min-width: 1100px) 23vw, (min-width: 700px) 31vw, 47vw">
+                            <img src="images/hair-accessories/daisy-hair-clips.jpg" alt="Handmade crochet daisy hair clips by Kasturi" width="604" height="614" loading="lazy" decoding="async">
+                        </picture>
+                    </button>
+                    <figcaption><span class="tile-cat">Hair Accessory</span><span class="tile-title">Daisy Hair Clips</span></figcaption>
+                </figure>
+                <figure class="tile reveal" data-tags="beanies">
+                    <button class="tile-btn" data-full="images/beanies/sage-bow-beanie.webp" data-title="Sage Bow Beanie" data-cat="Beanie" data-desc="A moss-green beanie finished with a little white bow." aria-label="View Sage Bow Beanie">
+                        <picture>
+                            <source type="image/webp" srcset="images/beanies/sage-bow-beanie-640.webp 640w, images/beanies/sage-bow-beanie.webp 720w" sizes="(min-width: 1100px) 23vw, (min-width: 700px) 31vw, 47vw">
+                            <img src="images/beanies/sage-bow-beanie.jpg" alt="Handmade crochet sage bow beanie by Kasturi" width="720" height="870" loading="lazy" decoding="async">
+                        </picture>
+                    </button>
+                    <figcaption><span class="tile-cat">Beanie</span><span class="tile-title">Sage Bow Beanie</span></figcaption>
+                </figure>
+                <figure class="tile reveal" data-tags="hair-accessories">
+                    <button class="tile-btn" data-full="images/hair-accessories/pink-bow-hair-clip.webp" data-title="Pink Bow Hair Clip" data-cat="Hair Accessory" data-desc="A soft pink bow clip for ponytails and braids." aria-label="View Pink Bow Hair Clip">
+                        <picture>
+                            <source type="image/webp" srcset="images/hair-accessories/pink-bow-hair-clip-640.webp 640w, images/hair-accessories/pink-bow-hair-clip.webp 720w" sizes="(min-width: 1100px) 23vw, (min-width: 700px) 31vw, 47vw">
+                            <img src="images/hair-accessories/pink-bow-hair-clip.jpg" alt="Handmade crochet pink bow hair clip by Kasturi" width="720" height="820" loading="lazy" decoding="async">
+                        </picture>
+                    </button>
+                    <figcaption><span class="tile-cat">Hair Accessory</span><span class="tile-title">Pink Bow Hair Clip</span></figcaption>
+                </figure>
+                <figure class="tile reveal" data-tags="keychains">
+                    <button class="tile-btn" data-full="images/keychains/bow-and-heart-keychains.webp" data-title="Bow &amp; Heart Keychains" data-cat="Keychain" data-desc="A white bow and a pink heart, sweet as a pair." aria-label="View Bow &amp; Heart Keychains">
+                        <picture>
+                            <source type="image/webp" srcset="images/keychains/bow-and-heart-keychains-640.webp 640w, images/keychains/bow-and-heart-keychains.webp 850w" sizes="(min-width: 1100px) 23vw, (min-width: 700px) 31vw, 47vw">
+                            <img src="images/keychains/bow-and-heart-keychains.jpg" alt="Handmade crochet bow &amp; heart keychains by Kasturi" width="850" height="840" loading="lazy" decoding="async">
+                        </picture>
+                    </button>
+                    <figcaption><span class="tile-cat">Keychain</span><span class="tile-title">Bow &amp; Heart Keychains</span></figcaption>
+                </figure>
+                <figure class="tile reveal" data-tags="flowers">
+                    <button class="tile-btn" data-full="images/flowers/pink-tulip-stem.webp" data-title="Pink Tulip" data-cat="Forever Flower" data-desc="A single blush tulip on a tall stem." aria-label="View Pink Tulip">
+                        <picture>
+                            <source type="image/webp" srcset="images/flowers/pink-tulip-stem-640.webp 640w, images/flowers/pink-tulip-stem.webp 620w" sizes="(min-width: 1100px) 23vw, (min-width: 700px) 31vw, 47vw">
+                            <img src="images/flowers/pink-tulip-stem.jpg" alt="Handmade crochet pink tulip by Kasturi" width="620" height="794" loading="lazy" decoding="async">
+                        </picture>
+                    </button>
+                    <figcaption><span class="tile-cat">Forever Flower</span><span class="tile-title">Pink Tulip</span></figcaption>
+                </figure>
+                <figure class="tile reveal" data-tags="keychains">
+                    <button class="tile-btn" data-full="images/keychains/heart-keychain-duo.webp" data-title="Heart Duo Keychain" data-cat="Keychain" data-desc="Two stacked hearts in pink and white." aria-label="View Heart Duo Keychain">
+                        <picture>
+                            <source type="image/webp" srcset="images/keychains/heart-keychain-duo-640.webp 640w, images/keychains/heart-keychain-duo.webp 720w" sizes="(min-width: 1100px) 23vw, (min-width: 700px) 31vw, 47vw">
+                            <img src="images/keychains/heart-keychain-duo.jpg" alt="Handmade crochet heart duo keychain by Kasturi" width="720" height="870" loading="lazy" decoding="async">
+                        </picture>
+                    </button>
+                    <figcaption><span class="tile-cat">Keychain</span><span class="tile-title">Heart Duo Keychain</span></figcaption>
+                </figure>
+                <figure class="tile reveal" data-tags="keychains flowers">
+                    <button class="tile-btn" data-full="images/keychains/evil-eye-and-flower-keychains.webp" data-title="Evil Eye &amp; Flower Set" data-cat="Keychain" data-desc="A navy evil eye with a latte-brown flower." aria-label="View Evil Eye &amp; Flower Set">
+                        <picture>
+                            <source type="image/webp" srcset="images/keychains/evil-eye-and-flower-keychains-640.webp 640w, images/keychains/evil-eye-and-flower-keychains.webp 912w" sizes="(min-width: 1100px) 23vw, (min-width: 700px) 31vw, 47vw">
+                            <img src="images/keychains/evil-eye-and-flower-keychains.jpg" alt="Handmade crochet evil eye &amp; flower set by Kasturi" width="912" height="820" loading="lazy" decoding="async">
+                        </picture>
+                    </button>
+                    <figcaption><span class="tile-cat">Keychain</span><span class="tile-title">Evil Eye &amp; Flower Set</span></figcaption>
+                </figure>
+                <figure class="tile reveal" data-tags="hair-accessories flowers">
+                    <button class="tile-btn" data-full="images/hair-accessories/daisy-hair-tie.webp" data-title="Daisy Hair Tie" data-cat="Hair Accessory" data-desc="A single daisy that sits perfectly on a ponytail." aria-label="View Daisy Hair Tie">
+                        <picture>
+                            <source type="image/webp" srcset="images/hair-accessories/daisy-hair-tie-640.webp 640w, images/hair-accessories/daisy-hair-tie.webp 598w" sizes="(min-width: 1100px) 23vw, (min-width: 700px) 31vw, 47vw">
+                            <img src="images/hair-accessories/daisy-hair-tie.jpg" alt="Handmade crochet daisy hair tie by Kasturi" width="598" height="614" loading="lazy" decoding="async">
+                        </picture>
+                    </button>
+                    <figcaption><span class="tile-cat">Hair Accessory</span><span class="tile-title">Daisy Hair Tie</span></figcaption>
+                </figure>
+                <!-- gallery:end -->
+            </div>
+        </section>
+
+        <!-- About -->
+        <section id="about" class="section about" aria-labelledby="about-title">
+            <div class="about-photos reveal" aria-hidden="true">
+                <div class="about-photo about-photo--main">
+                    <img src="images/keychains/puffy-flower-keychains-640.webp" alt="" loading="lazy" width="640" height="700">
+                </div>
+                <div class="about-photo about-photo--small">
+                    <img src="images/keychains/strawberry-keychains-640.webp" alt="" loading="lazy" width="640" height="820">
+                </div>
+                <img class="about-logo" src="images/brand/logo-circle.png" alt="" loading="lazy" width="512" height="512">
+            </div>
+            <div class="about-text reveal">
+                <p class="script">meet the maker</p>
+                <h2 id="about-title">Hello, I'm Kasturi</h2>
+                <p>I love turning soft yarn into colourful, cosy little things. What started as a hobby has grown into my own small business, and every piece still comes off my own hook.</p>
+                <p>From cute amigurumi to bag charms and flowers that last forever, each item is unique and made just for you.</p>
+                <ul class="promise" role="list">
+                    <li><svg width="22" height="22" aria-hidden="true"><use href="#i-flower"/></svg><span><strong>Handmade</strong> stitch by stitch</span></li>
+                    <li><svg width="22" height="22" aria-hidden="true"><use href="#i-flower"/></svg><span><strong>Custom colours</strong> on request</span></li>
+                    <li><svg width="22" height="22" aria-hidden="true"><use href="#i-flower"/></svg><span><strong>Small batches</strong>, made with care</span></li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- How to order -->
+        <section id="order" class="section order" aria-labelledby="order-title">
+            <header class="section-head reveal">
+                <p class="script">simple as</p>
+                <h2 id="order-title">How to order</h2>
+            </header>
+            <ol class="steps" role="list">
+                <li class="step reveal">
+                    <span class="step-num">01</span>
+                    <h3>Pick a piece</h3>
+                    <p>Browse the collection and choose your favourite, or dream up something new.</p>
+                </li>
+                <li class="step reveal">
+                    <span class="step-num">02</span>
+                    <h3>Send a message</h3>
+                    <p>Message me on WhatsApp or email with the piece, colours and how many you'd like.</p>
+                </li>
+                <li class="step reveal">
+                    <span class="step-num">03</span>
+                    <h3>I stitch it for you</h3>
+                    <p>Your order is made by hand. Collect it at school or we'll arrange pickup.</p>
+                </li>
+            </ol>
+        </section>
+
+        <!-- Contact -->
+        <section id="contact" class="section contact" aria-labelledby="contact-title">
+            <div class="contact-card reveal">
+                <svg class="contact-flower" width="56" height="56" aria-hidden="true"><use href="#i-flower"/></svg>
+                <p class="script">say hello</p>
+                <h2 id="contact-title">Let's make something lovely</h2>
+                <p>Want a custom piece, a gift set or just have a question? I'd love to hear from you.</p>
+                <div class="contact-actions">
+                    <a class="btn btn-primary" href="https://wa.me/918421062263?text=Hi%20Kasturi!%20I%27d%20love%20to%20order%20a%20crochet%20piece." target="_blank" rel="noopener noreferrer">
+                        <svg width="18" height="18" aria-hidden="true"><use href="#i-whatsapp"/></svg>
+                        Chat on WhatsApp
+                    </a>
+                    <a class="btn btn-ghost" href="mailto:craftedbykasturi@gmail.com">
+                        <svg width="18" height="18" aria-hidden="true"><use href="#i-mail"/></svg>
+                        Email me
+                    </a>
+                </div>
+                <ul class="contact-list" role="list">
+                    <li><svg width="18" height="18" aria-hidden="true"><use href="#i-mail"/></svg><a href="mailto:craftedbykasturi@gmail.com">craftedbykasturi@gmail.com</a></li>
+                    <li><svg width="18" height="18" aria-hidden="true"><use href="#i-pin"/></svg>Based in Kalyan, Mumbai</li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <img src="images/brand/logo-circle.png" alt="Crafted by Kasturi" loading="lazy" width="88" height="88">
+        <p class="script">made with love, one stitch at a time</p>
+        <p class="footer-small">&copy; 2026 Kasturi · Handmade in Kalyan, Mumbai</p>
     </footer>
 
-    <a href="https://wa.me/918421062263" class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
-        <svg viewBox="0 0 32 32" fill="white" width="28" height="28">
-            <path d="M16 0c-8.837 0-16 7.163-16 16 0 2.825 0.737 5.607 2.137 8.048l-2.137 7.952 7.933-2.127c2.42 1.37 5.173 2.127 8.067 2.127 8.837 0 16-7.163 16-16s-7.163-16-16-16zM16 29.467c-2.482 0-4.908-0.646-7.07-1.87l-0.507-0.292-5.247 1.408 1.417-5.267-0.316-0.523c-1.314-2.148-2.009-4.625-2.009-7.19 0-7.467 6.075-13.533 13.533-13.533s13.533 6.075 13.533 13.533-6.075 13.533-13.533 13.533zM21.933 18.667c-0.333-0.167-1.933-0.958-2.233-1.067s-0.517-0.167-0.733 0.167c-0.217 0.333-0.833 1.067-1.025 1.283s-0.375 0.25-0.708 0.083c-0.333-0.167-1.417-0.525-2.692-1.667-0.992-0.883-1.658-1.975-1.85-2.308s-0.021-0.512 0.146-0.679c0.15-0.146 0.333-0.383 0.5-0.575s0.225-0.333 0.333-0.558c0.108-0.225 0.058-0.417-0.025-0.575s-0.733-1.767-1.008-2.417c-0.267-0.633-0.533-0.55-0.733-0.558-0.192-0.008-0.408-0.008-0.625-0.008s-0.575 0.083-0.875 0.417c-0.3 0.333-1.158 1.133-1.158 2.767s1.183 3.208 1.35 3.433c0.167 0.225 2.333 3.567 5.65 5.008 0.792 0.342 1.408 0.546 1.892 0.7 0.792 0.25 1.517 0.217 2.092 0.133 0.633-0.092 1.933-0.792 2.208-1.558s0.275-1.425 0.192-1.558c-0.083-0.133-0.308-0.217-0.642-0.383z"/>
-        </svg>
+    <a href="https://wa.me/918421062263?text=Hi%20Kasturi!%20I%27d%20love%20to%20order%20a%20crochet%20piece." class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Chat with Kasturi on WhatsApp">
+        <svg width="28" height="28" aria-hidden="true"><use href="#i-whatsapp"/></svg>
     </a>
+
+    <!-- Lightbox -->
+    <dialog class="lightbox" id="lightbox" aria-labelledby="lb-title">
+        <div class="lb-inner">
+            <button class="lb-close" aria-label="Close" data-lb="close">&times;</button>
+            <figure class="lb-figure">
+                <div class="lb-media">
+                    <img id="lb-img" alt="">
+                    <button class="lb-nav lb-prev" aria-label="Previous piece" data-lb="prev">
+                        <svg width="22" height="22" aria-hidden="true" style="transform: scaleX(-1)"><use href="#i-arrow"/></svg>
+                    </button>
+                    <button class="lb-nav lb-next" aria-label="Next piece" data-lb="next">
+                        <svg width="22" height="22" aria-hidden="true"><use href="#i-arrow"/></svg>
+                    </button>
+                </div>
+                <figcaption class="lb-caption">
+                    <p class="lb-cat" id="lb-cat"></p>
+                    <h3 id="lb-title"></h3>
+                    <p id="lb-desc"></p>
+                    <a class="btn btn-primary" id="lb-ask" href="#" target="_blank" rel="noopener noreferrer">
+                        <svg width="18" height="18" aria-hidden="true"><use href="#i-whatsapp"/></svg>
+                        Ask about this piece
+                    </a>
+                </figcaption>
+            </figure>
+        </div>
+    </dialog>
 
     <script src="script.js" defer></script>
 </body>

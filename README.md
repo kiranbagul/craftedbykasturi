@@ -1,28 +1,30 @@
-# Kasturi - Handmade Crochet Website
+# Crafted by Kasturi
 
-A beautiful, mobile-friendly website showcasing Kasturi's handmade crochet creations.
+Website for Kasturi's handmade crochet pieces: keychains, bag charms, forever flowers, amigurumi, hair accessories and beanies. Plain HTML, CSS and JS with no build step. Open `index.html` or serve the folder.
 
-## Features
-- Clean, soft aesthetic design
-- Fully responsive (mobile, tablet, desktop)
-- Smooth scrolling navigation
-- Product showcase grid
-- About and contact sections
-
-## Setup
-1. Replace placeholder product images with actual photos
-2. Update contact email in index.html
-3. Open index.html in a browser to view
-
-## Customization
-- Edit `index.html` to update content
-- Modify `styles.css` to change colors and styling
-- Add more products by copying product-card divs
-
-## To Add Real Product Images
-Replace the placeholder image URLs in index.html with your actual product photos:
-```html
-<img src="path/to/your/image.jpg" alt="Product Name">
+```sh
+python3 -m http.server 8000   # then visit http://localhost:8000
 ```
 
-Enjoy your new website! 🧶
+## Folders
+
+| Path | What it holds |
+| --- | --- |
+| `originals/<category>/` | Untouched photos, renamed by product |
+| `images/<category>/` | Enhanced web images: `<slug>.jpg`, `<slug>.webp`, `<slug>-640.webp` (mobile size) |
+| `images/brand/` | Circular logo, favicon, Apple touch icon |
+| `tools/` | Scripts that produce the images and gallery markup |
+
+Categories: `keychains`, `bag-charms`, `flowers`, `amigurumi`, `hair-accessories`, `beanies`.
+
+## Adding a new product
+
+1. Put the photo in `originals/<category>/<product-name>.jpg`.
+2. Add a line for it to `SOURCES` in `tools/process_images.py`, then run `python3 tools/process_images.py`. This crops, colour-corrects, sharpens and exports the web sizes. Needs Pillow and numpy (`pip3 install pillow numpy`).
+3. Add a line to `ITEMS` in `tools/build_gallery.py` (title, extra filter tags, short description), then run `python3 tools/build_gallery.py`. This rewrites the gallery block in `index.html` between the `gallery:start` and `gallery:end` comments.
+
+Collection counts on the page update automatically.
+
+## Contact details
+
+The email and WhatsApp number (`918421062263`) appear in `index.html` and `script.js`. Update both if they change.
