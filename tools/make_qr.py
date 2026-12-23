@@ -13,7 +13,7 @@ from pathlib import Path
 import segno
 from PIL import Image, ImageDraw, ImageFont
 
-URL = "https://www.kiranbagul.com/craftedbykasturi/"
+URL = "https://craftedbykasturi.netlify.app/"
 ROOT = Path(__file__).resolve().parent.parent
 LOGO = ROOT / "images/brand/logo-circle.png"
 OUT = ROOT / "qr"
@@ -190,7 +190,7 @@ def make_card(qr_img, fonts):
     # Footer text
     text_center(d, qy + q + 70, "scan to see the collection", serif_it, ROSE_DEEP, W)
     text_center(d, qy + q + 170, "HANDMADE CROCHET  ·  KALYAN, MUMBAI", sans, MUTED, W, tracking=6)
-    text_center(d, qy + q + 245, "kiranbagul.com/craftedbykasturi", sans_small, MUTED, W)
+    text_center(d, qy + q + 245, "craftedbykasturi.netlify.app", sans_small, MUTED, W)
 
     # corner flowers
     for fx, fy, s in [(300, qy + q + 200, 28), (W - 300, qy + q + 200, 28)]:

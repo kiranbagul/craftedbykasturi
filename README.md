@@ -31,7 +31,7 @@ The email and WhatsApp number (`918421062263`) appear in `index.html` and `scrip
 
 ## QR code
 
-`qr/kasturi-qr.png` is the QR code on its own, with the logo in the centre. `qr/kasturi-qr-card.png` is a printable 6 × 8.3 in card at 300 dpi. Both point to https://www.kiranbagul.com/craftedbykasturi/.
+`qr/kasturi-qr.png` is the QR code on its own, with the logo in the centre. `qr/kasturi-qr-card.png` is a printable 6 × 8.3 in card at 300 dpi. Both point to https://craftedbykasturi.netlify.app/.
 
 To rebuild them, for example if the address changes, edit `URL` in `tools/make_qr.py` and run:
 
