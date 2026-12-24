@@ -27,6 +27,7 @@ ITEMS = [
     ("flowers", "tulip-bouquet", "Forever Tulip Bouquet", "", "A rainbow bunch of crochet tulips that never wilt."),
     ("amigurumi", "bumble-bee", "Bumble Bee Buddy", "", "A chubby, smiley bee that fits right in your palm."),
     ("keychains", "evil-eye-keychains", "Evil Eye Keychains", "", "Classic blue nazar keychains for good luck on the go."),
+    ("hair-accessories", "gajra-scrunchies", "Gajra Scrunchies", "", "Bobble-stitch scrunchies in rose red and jasmine white, tied with leafy green cords."),
     ("bag-charms", "blush-bow-bag-charm", "Blush Bow Bag Charm", "", "A soft pink bow with a bead accent for your handbag."),
     ("keychains", "puffy-flower-keychains", "Puffy Flower Keychains", "flowers", "Squishy six-petal flowers in sage, cream, blush and coral."),
     ("bag-charms", "cherry-bag-charm", "Cherry Bag Charm", "", "Deep red cherries on a leafy stem for totes and backpacks."),

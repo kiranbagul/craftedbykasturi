@@ -38,6 +38,7 @@ SOURCES = [
     ("originals/bag-charms/tulip-bag-charm.jpg", "bag-charms", "tulip-bag-charm", "light", None),
     ("originals/bag-charms/lily-of-the-valley-bag-charm.jpg", "bag-charms", "lily-of-the-valley-bag-charm", "light", None),
     ("originals/flowers/tulip-bouquet.jpg", "flowers", "tulip-bouquet", "light", None),
+    ("originals/hair-accessories/gajra-scrunchies.jpg", "hair-accessories", "gajra-scrunchies", "light", None),
     ("originals/hair-accessories/tulip-hair-tie.jpg", "hair-accessories", "tulip-hair-tie", "light", None),
     # Older photos: dimmer, some with vignettes or screenshot borders to crop away.
     ("originals/keychains/heart-keychain-duo.jpg", "keychains", "heart-keychain-duo", "light", (0, 0.12, 1, 0.80)),
